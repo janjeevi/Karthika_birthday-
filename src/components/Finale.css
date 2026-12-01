@@ -1,0 +1,198 @@
+
+.finale-page {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 55px 20px;
+  background: linear-gradient(135deg, #fff4df, #f5dfc5, #f9e8d2);
+}
+
+.finale-decorations span {
+  position: absolute;
+  font-size: 30px;
+  animation: finaleFloat 5s ease-in-out infinite;
+}
+
+.finale-decorations span:nth-child(1) {
+  top: 8%;
+  left: 10%;
+}
+
+.finale-decorations span:nth-child(2) {
+  top: 15%;
+  right: 12%;
+  animation-delay: 1s;
+}
+
+.finale-decorations span:nth-child(3) {
+  bottom: 18%;
+  left: 12%;
+  animation-delay: 2s;
+}
+
+.finale-decorations span:nth-child(4) {
+  top: 45%;
+  right: 8%;
+  animation-delay: 1.5s;
+}
+
+.finale-decorations span:nth-child(5) {
+  bottom: 10%;
+  right: 20%;
+  animation-delay: 2.5s;
+}
+
+.finale-decorations span:nth-child(6) {
+  top: 55%;
+  left: 6%;
+  animation-delay: 3s;
+}
+
+.finale-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 650px;
+  text-align: center;
+  padding: 38px 25px;
+  border: 1px solid rgba(160, 112, 76, 0.25);
+  border-radius: 25px;
+  background: rgba(255, 250, 241, 0.78);
+  box-shadow: 0 15px 45px rgba(94, 61, 37, 0.12);
+  animation: finaleAppear 1s ease both;
+}
+
+.finale-label {
+  color: #a47a58;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.finale-cake {
+  font-size: 75px;
+  animation: cakeBounce 2s ease-in-out infinite;
+}
+
+.finale-content h1 {
+  font-family: Georgia, serif;
+  font-size: 43px;
+  color: #754b36;
+  margin: 15px 0;
+}
+
+.finale-content h2 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  color: #b17c4e;
+  margin-bottom: 25px;
+}
+
+.finale-message {
+  color: #765b47;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 500px;
+  margin: auto;
+}
+
+.finale-wish {
+  color: #9a7254;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-top: 22px;
+}
+
+.finale-divider {
+  color: #c18b59;
+  font-size: 24px;
+  margin: 24px 0;
+}
+
+.finale-forever {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  font-style: italic;
+  color: #895a43;
+  margin-bottom: 8px;
+}
+
+.finale-names {
+  color: #a66e51;
+  font-family: Georgia, serif;
+  font-size: 23px;
+  margin: 0;
+}
+
+.finale-footer {
+  color: #a58a71;
+  font-size: 12px;
+  margin-top: 28px;
+}
+
+@keyframes finaleFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(-8deg);
+  }
+  50% {
+    transform: translateY(-18px) rotate(8deg);
+  }
+}
+
+@keyframes cakeBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes finaleAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .finale-page {
+    padding: 35px 13px;
+  }
+
+  .finale-content {
+    padding: 30px 18px;
+  }
+
+  .finale-content h1 {
+    font-size: 32px;
+  }
+
+  .finale-content h2 {
+    font-size: 21px;
+  }
+
+  .finale-message {
+    font-size: 14px;
+  }
+
+  .finale-cake {
+    font-size: 62px;
+  }
+
+  .finale-decorations span {
+    font-size: 23px;
+  }
+}

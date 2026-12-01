@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
+/* MAIN LETTER PAGE */
+.letter-page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #2b201d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* BACKGROUND PHOTOS */
+.letter-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  display: flex;
+  flex-direction: row;
+  overflow: hidden;
+}
+
+.letter-background img {
+  display: block;
+  width: 50%;
+  height: 100%;
+  flex: 0 0 50%;
+  object-fit: cover;
+}
+
+/* BTS LEFT SIDE */
+.letter-bg-bts {
+  order: 1;
+  object-position: center;
+}
+
+/* VMIN RIGHT SIDE */
+.letter-bg-vmin {
+  order: 2;
+  object-position: center;
+}
+
+/* SOFT OVERLAY */
+.letter-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgba(20, 12, 20, 0.28);
+  pointer-events: none;
+}
+
+/* LETTER CONTENT */
+.letter-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 18px;
+  text-align: center;
+}
+
+/* TOP AND BOTTOM TEXT */
+.letter-small,
+.letter-footer {
+  display: block;
+  color: #fff8ed;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin: 14px 0;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+}
+
+/* COMPLETELY TRANSPARENT LETTER */
+.letter-card {
+  position: relative;
+  width: 100%;
+  max-width: 620px;
+  box-sizing: border-box;
+  margin: 12px auto;
+  padding: 35px 38px;
+
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+
+  color: #fff8ed;
+  animation: letterAppear 0.9s ease both;
+}
+
+/* LETTER DECORATION */
+.letter-decoration {
+  display: block;
+  font-size: 38px;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+/* Romantic letter heading */
+.letter-card h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 48px;
+  color: #fff1d9;
+  margin: 15px 0 24px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+}
+
+/* Handwritten letter content */
+.letter-card p {
+  font-family: 'Caveat', cursive;
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.65;
+  margin: 15px 0;
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.95);
+}
+
+/* Birthday wish */
+.letter-card h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 34px;
+  color: #ffe2b8;
+  margin-top: 28px;
+  text-shadow: 0 2px 9px rgba(0, 0, 0, 0.9);
+}
+
+/* Zayra signature */
+.letter-signature {
+  font-family: 'Caveat', cursive;
+  font-size: 23px;
+  text-align: right;
+  margin-top: 28px;
+  line-height: 1.7;
+  color: #fff8ed;
+}
+
+.letter-signature strong {
+  font-family: 'Great Vibes', cursive;
+  font-size: 32px;
+  color: #ffe0b8;
+}
+
+@media (max-width: 600px) {
+  .letter-card h1 {
+    font-size: 39px;
+  }
+
+  .letter-card p {
+    font-size: 20px;
+  }
+
+  .letter-card h2 {
+    font-size: 29px;
+  }
+
+  .letter-signature {
+    font-size: 20px;
+  }
+
+  .letter-signature strong {
+    font-size: 28px;
+  }
+}
+  .letter-small,
+  .letter-footer {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+.letter-love {
+  font-family: 'Great Vibes', cursive;
+  font-size: 34px;
+  color: #ffe0b8;
+  margin-top: 24px;
+  text-shadow: 0 2px 9px rgba(0, 0, 0, 0.9);
+}
+
+@media (max-width: 600px) {
+  .letter-love {
+    font-size: 28px;
+  }
+}

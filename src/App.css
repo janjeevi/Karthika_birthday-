@@ -1,0 +1,1456 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+.birthday-page {
+  min-height: 100vh;
+  width: 100%;
+  padding: 50px 20px 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  text-align: center;
+  color: #563b2c;
+  background:
+    radial-gradient(circle at 15% 15%, #f9e9c9 0, transparent 30%),
+    radial-gradient(circle at 85% 80%, #f4d99f 0, transparent 30%),
+    #fff9ef;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.birthday-page h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 5vw, 3.8rem);
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #704b35;
+}
+
+.subtitle {
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  color: #96765e;
+  margin-bottom: 35px;
+  letter-spacing: 0.5px;
+}
+
+.birthday-card {
+  width: min(100%, 480px);
+  padding: 45px 30px;
+  border: 1px solid #ead9bd;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow: 0 15px 45px rgba(104, 72, 45, 0.12);
+  backdrop-filter: blur(8px);
+  animation: cardFloat 4s ease-in-out infinite;
+}
+
+.teddy {
+  display: block;
+  font-size: 5rem;
+  margin-bottom: 18px;
+  animation: teddyWave 2.5s ease-in-out infinite;
+}
+
+.birthday-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  color: #704b35;
+  margin-bottom: 15px;
+}
+
+.birthday-card p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #94765e;
+  margin-bottom: 28px;
+}
+
+.birthday-card button {
+  border: none;
+  border-radius: 50px;
+  padding: 15px 28px;
+  min-height: 50px;
+  background: #a56e45;
+  color: #fffaf2;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.birthday-card button:hover {
+  background: #805333;
+  transform: translateY(-4px);
+}
+
+.birthday-card button:active {
+  transform: scale(0.96);
+}
+
+.birthday-page footer {
+  margin-top: 35px;
+  color: #9b8069;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+@keyframes cardFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes teddyWave {
+  0%, 100% {
+    transform: rotate(-5deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .birthday-page {
+    padding: 40px 18px 25px;
+  }
+
+  .birthday-card {
+    padding: 38px 24px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+  .birthday-page {
+    min-height: 100svh;
+    padding: 35px 16px 22px;
+  }
+
+  .subtitle {
+    max-width: 290px;
+    line-height: 1.6;
+    margin-bottom: 28px;
+  }
+
+  .birthday-card {
+    padding: 35px 20px;
+    border-radius: 24px;
+  }
+
+  .teddy {
+    font-size: 4.2rem;
+  }
+
+  .birthday-card p {
+    font-size: 0.95rem;
+  }
+
+  .birthday-card button {
+    width: 100%;
+    max-width: 260px;
+  }
+
+  .birthday-page footer {
+    margin-top: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .birthday-card,
+  .teddy {
+    animation: none;
+  }
+
+  .birthday-card button {
+    transition: none;
+  }
+}
+
+
+
+/* Birthday Surprise Message */
+
+.surprise-note {
+  margin-top: 28px;
+  padding: 24px 18px;
+  border: 1px dashed #c89b70;
+  border-radius: 20px;
+  background: #fff8e9;
+  animation: revealNote 0.7s ease both;
+}
+
+.surprise-note span {
+  display: block;
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+  animation: sunflowerSpin 5s linear infinite;
+}
+
+.surprise-note h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.35rem;
+  color: #805333;
+  margin-bottom: 12px;
+}
+
+.surprise-note p {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: #8d705a;
+  margin-bottom: 12px;
+}
+
+.surprise-note .love-note {
+  font-weight: 700;
+  color: #a56e45;
+  margin-bottom: 0;
+}
+
+@keyframes revealNote {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes sunflowerSpin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Mobile surprise message */
+
+@media (max-width: 480px) {
+  .surprise-note {
+    padding: 22px 15px;
+    margin-top: 22px;
+  }
+
+  .surprise-note h3 {
+    font-size: 1.2rem;
+  }
+
+  .surprise-note p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .surprise-note,
+  .surprise-note span {
+    animation: none;
+  }
+}
+
+
+
+/* Magical Background */
+
+.birthday-page {
+  isolation: isolate;
+}
+
+.magic-background {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.magic-background span {
+  position: absolute;
+  display: block;
+  opacity: 0;
+  animation: magicalFloat 9s ease-in-out infinite;
+  filter: drop-shadow(0 3px 8px rgba(165, 110, 69, 0.2));
+}
+
+/* Different decoration positions */
+
+.magic-background span:nth-child(1) {
+  left: 8%;
+  top: 15%;
+  font-size: 28px;
+  animation-delay: 0s;
+}
+
+.magic-background span:nth-child(2) {
+  left: 85%;
+  top: 20%;
+  font-size: 30px;
+  animation-delay: 1s;
+}
+
+.magic-background span:nth-child(3) {
+  left: 15%;
+  top: 75%;
+  font-size: 35px;
+  animation-delay: 2s;
+}
+
+.magic-background span:nth-child(4) {
+  left: 80%;
+  top: 70%;
+  font-size: 25px;
+  animation-delay: 3s;
+}
+
+.magic-background span:nth-child(5) {
+  left: 92%;
+  top: 45%;
+  font-size: 32px;
+  animation-delay: 1.5s;
+}
+
+.magic-background span:nth-child(6) {
+  left: 5%;
+  top: 45%;
+  font-size: 32px;
+  animation-delay: 2.5s;
+}
+
+.magic-background span:nth-child(7) {
+  left: 65%;
+  top: 12%;
+  font-size: 24px;
+  animation-delay: 4s;
+}
+
+.magic-background span:nth-child(8) {
+  left: 45%;
+  top: 88%;
+  font-size: 28px;
+  animation-delay: 3.5s;
+}
+
+/* Floating and glowing movement */
+
+@keyframes magicalFloat {
+  0% {
+    opacity: 0;
+    transform: translateY(25px) rotate(0deg) scale(0.7);
+  }
+
+  25% {
+    opacity: 0.8;
+  }
+
+  50% {
+    transform: translateY(-25px) rotate(15deg) scale(1.1);
+    opacity: 1;
+  }
+
+  75% {
+    opacity: 0.7;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-65px) rotate(-15deg) scale(0.8);
+  }
+}
+
+/* Content above decorations */
+
+.landing-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Mobile animation adjustments */
+
+@media (max-width: 480px) {
+  .magic-background span {
+    font-size: 22px;
+    animation-duration: 11s;
+  }
+
+  .magic-background span:nth-child(4),
+  .magic-background span:nth-child(5) {
+    font-size: 20px;
+  }
+}
+
+/* Reduce motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .magic-background span {
+    animation: none;
+    opacity: 0.35;
+  }
+}
+
+
+/* Premium Birthday Card Effects */
+
+.birthday-card {
+  position: relative;
+  overflow: hidden;
+  transform-style: preserve-3d;
+  transition:
+    transform 0.45s ease,
+    box-shadow 0.45s ease,
+    border-color 0.45s ease;
+}
+
+/* Soft golden glow */
+
+.birthday-card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  background: linear-gradient(
+    120deg,
+    transparent 20%,
+    rgba(255, 218, 145, 0.45),
+    transparent 80%
+  );
+  transform: translateX(-100%);
+  transition: transform 0.8s ease;
+  pointer-events: none;
+}
+
+.birthday-card:hover::before {
+  transform: translateX(100%);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .birthday-card:hover {
+    transform: perspective(1000px) rotateX(2deg) rotateY(-2deg)
+      translateY(-8px);
+    box-shadow:
+      0 25px 60px rgba(104, 72, 45, 0.16),
+      0 0 25px rgba(238, 197, 128, 0.18);
+    border-color: #e2bd87;
+  }
+}
+
+/* Teddy gentle bounce */
+
+.teddy {
+  animation: teddyBounce 3s ease-in-out infinite;
+}
+
+@keyframes teddyBounce {
+  0%, 100% {
+    transform: translateY(0) rotate(-3deg);
+  }
+
+  50% {
+    transform: translateY(-12px) rotate(3deg);
+  }
+}
+
+/* Touch devices */
+
+@media (hover: none) {
+  .birthday-card:hover {
+    transform: none;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .birthday-card,
+  .birthday-card::before,
+  .teddy {
+    animation: none;
+    transition: none;
+  }
+}
+
+
+
+/* Confetti Burst */
+
+.birthday-card {
+  position: relative;
+  overflow: hidden;
+}
+
+
+/* =================================
+   BIRTHDAY CONFETTI ANIMATION
+================================= */
+
+.confetti-burst {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.confetti-burst span {
+  position: absolute;
+  top: 15%;
+  font-size: 28px;
+  opacity: 0;
+  animation: confettiFly 3.5s ease-out forwards;
+  will-change: transform, opacity;
+}
+
+/* Keep birthday content above confetti */
+
+.birthday-card > :not(.confetti-burst) {
+  position: relative;
+  z-index: 3;
+}
+
+/* Confetti movement */
+
+@keyframes confettiFly {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0.3) rotate(0deg);
+  }
+
+  15% {
+    opacity: 1;
+    transform: translate(0, -30px) scale(1.3) rotate(90deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: translate(var(--drift), 120px)
+      scale(1.2) rotate(220deg);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(
+      calc(var(--drift) * 1.5),
+      280px
+    ) scale(0.5) rotate(360deg);
+  }
+}
+
+/* Mobile confetti */
+
+@media (max-width: 480px) {
+  .confetti-burst span {
+    font-size: 20px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .confetti-burst {
+    display: none;
+  }
+}
+
+
+/* =================================
+   MEMORY LANE SECTION
+================================= */
+
+.memory-section {
+  width: 100%;
+  padding: 100px 30px;
+  margin-top: 50px;
+  background: #f8efdf;
+  position: relative;
+  overflow: hidden;
+}
+
+.memory-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 55px;
+}
+
+.memory-tag {
+  display: inline-block;
+  color: #a47a53;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+}
+
+.memory-heading h2 {
+  font-family: 'Playfair Display', serif;
+  color: #704b35;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  margin-bottom: 15px;
+}
+
+.memory-heading p {
+  color: #96765e;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* Memory cards layout */
+
+.memory-grid {
+  width: min(100%, 1050px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px;
+  align-items: start;
+}
+
+/* Polaroid card */
+
+.memory-card {
+  position: relative;
+  padding: 15px 15px 25px;
+  background: #fffdf7;
+  border: 1px solid #eadcc5;
+  border-radius: 5px;
+  box-shadow: 0 10px 25px rgba(91, 63, 39, 0.12);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.memory-card:nth-child(1) {
+  transform: rotate(-3deg);
+}
+
+.memory-card:nth-child(2) {
+  transform: rotate(2deg);
+  margin-top: 25px;
+}
+
+.memory-card:nth-child(3) {
+  transform: rotate(-2deg);
+}
+
+/* Tape decoration */
+
+.memory-card::before {
+  content: "";
+  position: absolute;
+  width: 65px;
+  height: 20px;
+  background: rgba(222, 190, 139, 0.55);
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-4deg);
+  z-index: 2;
+}
+
+/* Photo placeholder */
+
+.memory-photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: linear-gradient(145deg, #f4e5c9, #ead4ad);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  color: #96765e;
+  overflow: hidden;
+}
+
+.memory-photo span {
+  font-size: 4rem;
+  transition: transform 0.4s ease;
+}
+
+.memory-photo small {
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+}
+
+/* Photo captions */
+
+.memory-caption {
+  padding: 20px 8px 0;
+  text-align: center;
+}
+
+.memory-caption h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  color: #704b35;
+  margin-bottom: 10px;
+}
+
+.memory-caption p {
+  color: #96765e;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.memory-caption > span {
+  color: #b08760;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Desktop hover animation */
+
+@media (hover: hover) and (pointer: fine) {
+  .memory-card:hover {
+    transform: rotate(0deg) translateY(-12px) scale(1.04);
+    box-shadow: 0 22px 40px rgba(91, 63, 39, 0.2);
+  }
+
+  .memory-card:hover .memory-photo span {
+    transform: scale(1.2) rotate(8deg);
+  }
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .memory-section {
+    padding: 75px 22px;
+  }
+
+  .memory-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 520px) {
+  .memory-section {
+    padding: 65px 22px;
+    margin-top: 35px;
+  }
+
+  .memory-heading {
+    margin-bottom: 40px;
+  }
+
+  .memory-tag {
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+  }
+
+  .memory-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 38px;
+    max-width: 340px;
+  }
+
+  .memory-card:nth-child(1) {
+    transform: rotate(-2deg);
+  }
+
+  .memory-card:nth-child(2) {
+    transform: rotate(2deg);
+    margin-top: 0;
+  }
+
+  .memory-card:nth-child(3) {
+    transform: rotate(-1deg);
+  }
+
+  .memory-photo span {
+    font-size: 3.5rem;
+  }
+
+  .memory-caption h3 {
+    font-size: 1.25rem;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .memory-card,
+  .memory-photo span {
+    transition: none;
+  }
+}
+
+
+
+/* =================================
+   PAGE NAVIGATION
+================================= */
+
+.page-navigation {
+  width: min(100% - 40px, 650px);
+  margin: 35px auto;
+  padding: 12px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 253, 247, 0.92);
+  border: 1px solid #ead9bd;
+  border-radius: 50px;
+  box-shadow: 0 8px 25px rgba(104, 72, 45, 0.10);
+  backdrop-filter: blur(12px);
+}
+
+.nav-item {
+  flex: 1;
+  min-width: 0;
+  min-height: 60px;
+  border: none;
+  border-radius: 35px;
+  background: transparent;
+  color: #96765e;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.nav-item span {
+  font-size: 1.35rem;
+  transition: transform 0.3s ease;
+}
+
+.nav-item small {
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.nav-item.active {
+  background: #f1dfc3;
+  color: #704b35;
+}
+
+.nav-item.active span {
+  transform: translateY(-2px);
+}
+
+@media (hover: hover) {
+  .nav-item:hover {
+    background: #f8edda;
+    color: #704b35;
+  }
+
+  .nav-item:hover span {
+    transform: translateY(-3px);
+  }
+}
+
+/* Mobile navigation */
+
+@media (max-width: 520px) {
+  .page-navigation {
+    position: fixed;
+    z-index: 100;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 24px);
+    margin: 0;
+    padding: 8px 5px;
+    gap: 2px;
+    border-radius: 22px;
+    box-shadow: 0 5px 25px rgba(75, 49, 31, 0.18);
+  }
+
+  .nav-item {
+    min-height: 55px;
+    border-radius: 16px;
+  }
+
+  .nav-item span {
+    font-size: 1.2rem;
+  }
+
+  .nav-item small {
+    font-size: 0.62rem;
+  }
+
+  .birthday-page {
+    padding-bottom: 100px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-item,
+  .nav-item span {
+    transition: none;
+  }
+}
+
+
+
+/* =================================
+   OUR LITTLE GALLERY
+================================= */
+
+.gallery-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 75px 30px 120px;
+  background:
+    radial-gradient(circle at 10% 10%, #f9e9c9, transparent 35%),
+    #fff9ef;
+}
+
+.gallery-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 55px;
+}
+
+.gallery-heading > span {
+  color: #a47a53;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.gallery-heading h1 {
+  font-family: 'Playfair Display', serif;
+  color: #704b35;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  margin: 15px 0;
+}
+
+.gallery-heading p {
+  color: #96765e;
+  line-height: 1.7;
+}
+
+/* Photo grid */
+
+.gallery-grid {
+  width: min(100%, 1100px);
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px;
+}
+
+/* Polaroid cards */
+
+.gallery-card {
+  position: relative;
+  padding: 13px 13px 22px;
+  background: #fffdf7;
+  border: 1px solid #eadcc5;
+  box-shadow: 0 8px 22px rgba(91, 63, 39, 0.12);
+  cursor: pointer;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  animation: galleryAppear 0.7s ease both;
+}
+
+.gallery-card:nth-child(3n + 1) {
+  transform: rotate(-2deg);
+}
+
+.gallery-card:nth-child(3n + 2) {
+  transform: rotate(2deg);
+}
+
+.gallery-card:nth-child(3n) {
+  transform: rotate(-1deg);
+}
+
+.gallery-card:nth-child(2n) {
+  animation-delay: 0.1s;
+}
+
+.gallery-card:nth-child(3n) {
+  animation-delay: 0.2s;
+}
+
+.gallery-photo {
+  aspect-ratio: 4 / 3;
+  background: linear-gradient(145deg, #f5e8d0, #ead5b5);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  color: #96765e;
+}
+
+.gallery-photo span {
+  font-size: 3.5rem;
+}
+
+.gallery-photo small {
+  font-size: 0.7rem;
+  letter-spacing: 1px;
+}
+
+.gallery-caption {
+  padding: 17px 5px 0;
+  text-align: center;
+}
+
+.gallery-caption h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  color: #704b35;
+  margin-bottom: 7px;
+}
+
+.gallery-caption p {
+  color: #96765e;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* Hover effect */
+
+@media (hover: hover) and (pointer: fine) {
+  .gallery-card:hover {
+    transform: rotate(0deg) translateY(-10px) scale(1.04);
+    box-shadow: 0 20px 35px rgba(91, 63, 39, 0.2);
+  }
+}
+
+@keyframes galleryAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Fullscreen photo preview */
+
+.photo-preview {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(45, 30, 20, 0.78);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  animation: previewFade 0.3s ease;
+}
+
+.preview-card {
+  width: min(100%, 420px);
+  position: relative;
+  background: #fffaf0;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  animation: previewPop 0.35s ease;
+}
+
+.preview-close {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  border: none;
+  background: transparent;
+  color: #704b35;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.preview-placeholder {
+  aspect-ratio: 4 / 3;
+  background: #f2e1c5;
+  display: grid;
+  place-items: center;
+  font-size: 5rem;
+  margin-bottom: 20px;
+}
+
+.preview-card h2 {
+  font-family: 'Playfair Display', serif;
+  color: #704b35;
+  margin-bottom: 10px;
+}
+
+.preview-card p {
+  color: #96765e;
+}
+
+@keyframes previewFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes previewPop {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .gallery-grid {
+    width: min(100%, 1200px);
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 520px) {
+  .gallery-page {
+    padding: 55px 17px 110px;
+  }
+
+  .gallery-heading {
+    margin-bottom: 38px;
+  }
+
+  .gallery-heading > span {
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 14px;
+  }
+
+  .gallery-card {
+    padding: 8px 8px 15px;
+  }
+
+  .gallery-photo span {
+    font-size: 2.5rem;
+  }
+
+  .gallery-photo small {
+    font-size: 0.6rem;
+  }
+
+  .gallery-caption {
+    padding-top: 12px;
+  }
+
+  .gallery-caption h3 {
+    font-size: 0.95rem;
+  }
+
+  .gallery-caption p {
+    font-size: 0.72rem;
+  }
+
+  .preview-card {
+    padding: 20px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-card,
+  .preview-card,
+  .photo-preview {
+    animation: none;
+    transition: none;
+  }
+}
+
+
+/* Gallery card spacing and image fit */
+
+.gallery-grid {
+  align-items: start;
+  gap: 24px;
+}
+
+.gallery-card {
+  height: auto;
+  min-height: 0;
+  padding: 12px 12px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-self: start;
+  gap: 0;
+}
+
+.gallery-photo {
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  background: #f1dfc2;
+}
+
+.gallery-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.gallery-caption {
+  padding: 12px 4px 0;
+  margin: 0;
+  text-align: center;
+}
+
+.gallery-caption h3 {
+  margin: 0 0 6px;
+  line-height: 1.3;
+}
+
+.gallery-caption p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Mobile gallery */
+
+@media (max-width: 600px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .gallery-card {
+    padding: 8px 8px 12px;
+  }
+
+  .gallery-photo {
+    height: 190px;
+  }
+
+  .gallery-caption {
+    padding-top: 9px;
+  }
+
+  .gallery-caption h3 {
+    font-size: 15px;
+  }
+
+  .gallery-caption p {
+    font-size: 12px;
+  }
+}
+
+
+/* PHOTO PREVIEW */
+.photo-preview {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(35, 25, 18, 0.88);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  animation: previewFade 0.3s ease;
+}
+
+.preview-card {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #fff8ed;
+  border-radius: 22px;
+  padding: 22px;
+  text-align: center;
+  animation: previewPop 0.35s ease;
+}
+
+.preview-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  background: #ead8c2;
+  color: #543b2b;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.preview-count {
+  display: block;
+  margin-bottom: 14px;
+  color: #96745b;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.preview-image {
+  display: block;
+  width: 100%;
+  max-height: 55vh;
+  object-fit: contain;
+  border-radius: 14px;
+  background: #f1e5d5;
+}
+
+.preview-card h2 {
+  color: #60432f;
+  margin: 16px 0 6px;
+}
+
+.preview-card p {
+  color: #92745d;
+  margin: 0;
+}
+
+.preview-navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.preview-navigation button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 30px;
+  background: #76543d;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.preview-navigation button:hover {
+  background: #a47b53;
+  transform: translateY(-2px);
+}
+
+@keyframes previewFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes previewPop {
+  from {
+    opacity: 0;
+    transform: scale(0.92) translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .photo-preview {
+    padding: 12px;
+  }
+
+  .preview-card {
+    padding: 18px 14px;
+    border-radius: 18px;
+  }
+
+  .preview-image {
+    max-height: 50vh;
+  }
+}
+
+.memory-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 4px;
+}
+
+
+
+/* Middle card - photo frame only */
+.memory-card:nth-child(2) {
+  width: auto;
+  transform: none;
+}
+
+.memory-card:nth-child(2) .memory-photo {
+  width: 155px;
+  height: 220px;
+  margin: 0 auto;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.memory-card:nth-child(2) .memory-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+ transform: rotate(-90deg) scale(1);
+}
+
+@media (max-width: 600px) {
+  .memory-card:nth-child(2) .memory-photo {
+    width: 150px;
+    height: 200px;
+  }
+}
+
+/* Reduce only the sand-colour space in second card */
+.memory-card:nth-child(2) .memory-photo {
+  background: transparent;
+  padding: 0;
+}
+
+.memory-card:nth-child(2) .memory-photo img {
+  background: transparent;
+}  /* Reduce empty space around second memory photo */
+.memory-card:nth-child(2) .memory-photo {
+  height: 200px;
+width: 250px;
+  padding: 0;
+  margin-bottom: 0;
+  background: transparent;
+}
+
+.memory-card:nth-child(2) .memory-caption {
+  padding-top: 12px;
+}
+
